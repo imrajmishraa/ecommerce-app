@@ -1,9 +1,9 @@
-import rateLimit from express-rate-limit;
+import rateLimit from "express-rate-limit";
 
 const rateLimiter = rateLimit({
   windowMs: 15 * 60 * 1000, // 15 min
   limit: 200,
-  standardHeaders: draft-8,
+  standardHeaders: "draft-8",
   legacyHeaders: false,
   skipSuccessfulRequests: false,
   skipFailedRequests: false,
@@ -19,4 +19,3 @@ const rateLimiter = rateLimit({
 });
 
 export { rateLimiter };
-
