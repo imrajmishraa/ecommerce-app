@@ -2,7 +2,7 @@ class ApiError extends Error {
   public readonly statusCode: number;
   public readonly success: boolean;
   public readonly errors: unknown[];
-  public readonly data: string;
+  public readonly data: null;
 
   constructor(
     statusCode: number,
@@ -13,7 +13,7 @@ class ApiError extends Error {
     super(message);
 
     this.statusCode = statusCode;
-    this.message = message;
+    this.success = false;
     this.errors = errors;
     this.data = null;
 
